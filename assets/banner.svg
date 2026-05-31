@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="12" fill="url(#g)" />
+  <g fill="#fff" font-family="Inter, Arial, sans-serif">
+    <text x="40" y="86" font-size="36" font-weight="700">Django Bug Fix Collection</text>
+    <text x="40" y="130" font-size="20" opacity="0.95">Real-world issues &amp; practical fixes — verified case studies</text>
+  </g>
+  <g transform="translate(920,30)" fill="#fff" opacity="0.16">
+    <rect x="0" y="0" width="240" height="180" rx="8" />
+  </g>
+</svg>
